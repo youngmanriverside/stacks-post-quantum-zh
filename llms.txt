@@ -1,0 +1,19 @@
+---
+layout: null
+---
+# Stacks 繁中筆記
+
+> 個人整理的 Stacks 與比特幣生態繁中事實筆記。不是 Stacks 官方立場，也不是投資建議。語言：zh-Hant。
+
+本倉庫同時提供瀏覽器頁面與原始 Markdown，方便人和 AI 代理閱讀、核對來源。
+
+## 文章
+
+- [還沒有抗量子，但也沒有被攻破]({{ site.url }}{{ site.baseurl }}/docs/stacks-4.1-post-quantum-2026-12-03/)：截至 2026-12-03 的 v2 事實整理（12/2 政府公告的適用範圍、比特幣／Stacks 後量子現況、Stacks 4.1、2030 路線圖與 PoX-6）
+- [同一篇的完整純文字]({{ site.url }}{{ site.baseurl }}/llms-full.txt)
+- [同一篇的原始 Markdown](https://github.com/{{ site.repository }}/blob/main/docs/stacks-4.1-post-quantum-2026-12-03.md)
+
+## 選用
+
+- [網站首頁]({{ site.url }}{{ site.baseurl }}/)
+- [sitemap.xml]({{ site.url }}{{ site.baseurl }}/sitemap.xml)

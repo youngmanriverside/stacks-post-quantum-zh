@@ -1,0 +1,42 @@
+# 本站是 GitHub Pages 專案站。
+# 若倉庫改名，請改下面三處（搜尋 stacks-post-quantum-zh 即可全部找到）：
+#   1. baseurl
+#   2. repository
+#   3. README.md、llms-full.txt 裡寫死的網址與指令
+# robots.txt、llms.txt、sitemap.xml 會依 baseurl 自動產生。
+title: Stacks 繁中筆記
+description: 個人整理的 Stacks 與比特幣生態繁中事實筆記。不是 Stacks 官方立場，也不是投資建議。
+lang: zh-Hant
+timezone: Asia/Taipei
+
+url: "https://youngmanriverside.github.io"
+baseurl: "/stacks-post-quantum-zh"
+repository: youngmanriverside/stacks-post-quantum-zh
+
+theme: minima
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-feed
+
+minima:
+  skin: auto
+
+header_pages:
+  - index.md
+
+# 首頁用 index.md，不要把 README 編進站裡
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .gitignore
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: zh-Hant
+      layout: page

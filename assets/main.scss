@@ -1,0 +1,32 @@
+---
+---
+@import "minima";
+
+html {
+  font-size: 18px;
+}
+
+body {
+  font-family: "Noto Sans TC", "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+  line-height: 1.8;
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3 {
+  line-height: 1.4;
+  font-weight: 650;
+}
+
+.article-source {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e8e8e8;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* minima 頁尾會把站名顯示兩次，只留聯絡區與說明 */
+.footer-heading {
+  display: none;
+}
