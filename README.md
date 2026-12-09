@@ -12,7 +12,7 @@
 
 ## 文章
 
-- [還沒有抗量子，但也沒有被攻破](docs/stacks-4.1-post-quantum-2026-12-03.md)（整理日期：2026-12-03，台北時間）
+- [還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）](docs/stacks-4.1-post-quantum-2026-12-03.md)（整理日期：2026-12-09，台北時間）
   - 預定網頁：https://youngmanriverside.github.io/stacks-post-quantum-zh/docs/stacks-4.1-post-quantum-2026-12-03/
 
 ## 給 AI 代理

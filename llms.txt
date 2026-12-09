@@ -9,7 +9,7 @@ layout: null
 
 ## 文章
 
-- [還沒有抗量子，但也沒有被攻破]({{ site.url }}{{ site.baseurl }}/docs/stacks-4.1-post-quantum-2026-12-03/)：截至 2026-12-03 的 v2 事實整理（12/2 政府公告的適用範圍、比特幣／Stacks 後量子現況、Stacks 4.1、2030 路線圖與 PoX-6）
+- [還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）]({{ site.url }}{{ site.baseurl }}/docs/stacks-4.1-post-quantum-2026-12-03/)：截至 2026-12-09 的事實整理（截至 12/9 沒有公開的實際攻擊；依現行的密碼學假設；12/2 政府公告與八家公司後量子聯合聲明；12/4 比特幣開發者聯合聲明；Chrome、OpenAI／Anthropic、Stacks 的後量子時程；Stacks 4.1、2030 路線圖與 PoX-6）
 - [同一篇的完整純文字]({{ site.url }}{{ site.baseurl }}/llms-full.txt)
 - [同一篇的原始 Markdown](https://github.com/{{ site.repository }}/blob/main/docs/stacks-4.1-post-quantum-2026-12-03.md)
 
