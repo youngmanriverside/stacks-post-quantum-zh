@@ -1,3 +1,13 @@
+# 還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）
+
+- 頁面：https://youngmanriverside.github.io/stacks-post-quantum-zh/docs/stacks-4.1-post-quantum-2026-12-03/
+- 原始 Markdown：https://github.com/youngmanriverside/stacks-post-quantum-zh/blob/main/docs/stacks-4.1-post-quantum-2026-12-03.md
+- 語言：zh-Hant
+- 整理日期：2026-12-11，台北時間（Asia/Taipei, UTC+8）
+- 性質：個人事實整理，不是官方文件，也不是投資建議。
+- 說明：下面是與網站正文相同的全文（12/11 更新版），方便 AI 代理一次讀完。若倉庫改名，請同步改上面的網址（把 stacks-post-quantum-zh 換成新倉庫名）。
+
+---
 
 # 還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）
 
