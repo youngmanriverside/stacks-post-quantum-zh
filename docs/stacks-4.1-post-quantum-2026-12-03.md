@@ -1,7 +1,7 @@
 ---
 layout: article
 title: "還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）"
-date: 2026-12-09
+date: 2026-12-11
 lang: zh-Hant
 description: "個人事實整理（截至 2026-12-09）：還沒有抗量子，但也沒有被攻破；截至 12/9 沒有公開的實際攻擊。依現行的密碼學假設，傳統電腦無法從比特幣的公鑰推出私鑰；被討論的主要威脅，是將來足夠強的量子電腦。新增 12/4 比特幣開發者聯合聲明、Chrome 2027-03-15、OpenAI／Anthropic 2027 上半年、Stacks 後量子路線圖 2027 年 4 月。Stacks 4.1 不是後量子升級。不是官方文件，也不是投資建議。"
 permalink: /docs/stacks-4.1-post-quantum-2026-12-03/
@@ -9,7 +9,7 @@ permalink: /docs/stacks-4.1-post-quantum-2026-12-03/
 
 # 還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）
 
-- 整理日期：2026-12-09，台北時間（Asia/Taipei, UTC+8）
+- 整理日期：2026-12-11，台北時間（Asia/Taipei, UTC+8）
 - 事實截止：技術與政府文件以 2026-12-09 13:05 台北時間查核為準；鏈上高度同此時刻（主網 burn 979,366；測試網 burn 47,266）。
 - 標題／封面：「還沒有抗量子，但也沒有被攻破」（截至 12/9 沒有公開的實際攻擊）
 - 性質：個人事實整理，對應一支約 90 秒的說明短影音。不是官方文件，也不是投資建議。
@@ -132,9 +132,9 @@ Stacks 這邊，官方在 2026-11-11 寫過：工程師用 Lamport 一次性簽�
 
 Stacks 4.1（對應 SIP-046）的內容是：新合約預設使用新版 Clarity 7、把 sBTC 存款地址換成新格式（v2），以及移除已經失效的舊比特幣操作。[來源：Stacks Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [來源：4.1.0 發佈說明](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0)
 
-官方寫明：一般 STX 或 BTC 持有人不必做任何事；節點、礦工和簽署者必須在生效前升到 4.1.0，否則會跟不上鏈。[來源：Stacks Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [來源：4.1.0 發佈說明](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0)
+官方寫明：一般 STX 或 BTC 持有人不必做任何事；節點、礦工和簽署者必須使用 4.1.0；官方在生效後的文章寫「If you haven't upgraded, do so now」。[來源：Stacks Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [來源：4.1.0 發佈說明](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [來源：Stacks Labs，Stacks 4.1 is live](https://www.stacks.co/blog/stacks-4-1-is-live)
 
-Stacks 4.1 預計在比特幣區塊 979,500 生效。實際時間取決於比特幣出塊速度。截至 2026-12-09 13:05 台北時間，主網高度是 979,366，距離 979,500 還差 134 塊；依最近 36～144 個區塊的平均出塊速度推算，預計約在 2026-12-10 午後到晚上（台北時間）。這是整理者依出塊速度的推算，不是官方時間；請以區塊高度為準。[來源：Stacks Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [來源：Hiro 主網 API](https://api.hiro.so/v2/info)
+Stacks 4.1 已在比特幣區塊 979,500 生效，生效區塊時間為 2026-12-10 11:34（台北時間）。Stacks Labs 在〈Stacks 4.1 is live〉寫道：「Stacks 4.1 activated today at Bitcoin block 979,500。」[來源：Stacks Labs，Stacks 4.1 is live](https://www.stacks.co/blog/stacks-4-1-is-live) [來源：Hiro 主網 burn 區塊 979,500](https://api.hiro.so/extended/v2/burn-blocks/979500)
 
 測試網的 4.1 已經生效。生效高度是測試網 burn 區塊 45,300；這個區塊的時間是 2026-12-04 01:07 台北時間（2026-12-03 17:07 UTC）。官方部落格時間軸上的「Nov 25, 2026: Testnet and staking testnet upgraded」，指的是測試網完成升級，不是 4.1 在測試網生效的日期。[來源：Stacks Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [來源：4.1.0 發佈說明](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [來源：Hiro 測試網 burn 區塊 45,300](https://api.testnet.hiro.so/extended/v2/burn-blocks/45300)
 
@@ -242,8 +242,8 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 - SHRINCS 在 BIP 清單裡沒有編號。[BIP 清單](https://raw.githubusercontent.com/bitcoin/bips/master/README.mediawiki)
 - Stacks 的 Lamport 實驗不改共識、也不改 sBTC 保管；後續是評估。[Labs，2026-11-11](https://www.stacks.co/blog/the-first-post-quantum-sbtc-transfer-on-stacks-mainnet)
 - 截至 2026-12-09，SIP 清單仍沒有後量子 SIP，也沒有 PoX-6 SIP；Stacks Labs 12/4 公布後量子路線圖，目標 2027 年 4 月，並說一份 SIP 草稿在進行中。[SIP 清單](https://github.com/stacksgov/sips/blob/main/README.md) [Stacks 後量子路線圖，2026-12-04](https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027)
-- 4.1 不是後量子升級；主網生效高度 979,500；一般持有人不必操作；預計在區塊 979,500 生效，依出塊速度推算約在 2026-12-10 午後到晚上（台北時間），以區塊高度為準。[Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [4.1.0](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [主網 API](https://api.hiro.so/v2/info)
-- 2026-12-09 13:05 台北時間：主網 burn 高度 979,366，距離 979,500 還差 134 塊；測試網 burn 高度 47,266。測試網 4.1 已在 burn 區塊 45,300 生效（該區塊時間 2026-12-04 01:07 台北時間）；官方時間軸的 2026-11-25 是測試網完成升級的日期。[Hiro 測試網 burn 區塊 45,300](https://api.testnet.hiro.so/extended/v2/burn-blocks/45300) [主網 API](https://api.hiro.so/v2/info) [測試網 API](https://api.testnet.hiro.so/v2/info) [Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect)
+- 4.1 不是後量子升級；主網生效高度 979,500；一般持有人不必操作；已在區塊 979,500 生效，生效區塊時間 2026-12-10 11:34（台北時間）。[Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) [4.1.0](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [主網 API](https://api.hiro.so/v2/info) [Stacks 4.1 is live](https://www.stacks.co/blog/stacks-4-1-is-live)
+- 2026-12-09 13:05 台北時間：主網 burn 高度 979,366（生效前的快照）；2026-12-11 13:40 台北時間主網 burn 高度 979,646；主網 epoch：Epoch41；測試網 burn 高度 47,266。測試網 4.1 已在 burn 區塊 45,300 生效（該區塊時間 2026-12-04 01:07 台北時間）；官方時間軸的 2026-11-25 是測試網完成升級的日期。[Hiro 測試網 burn 區塊 45,300](https://api.testnet.hiro.so/extended/v2/burn-blocks/45300) [主網 API](https://api.hiro.so/v2/info) [測試網 API](https://api.testnet.hiro.so/v2/info) [Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect)
 - 2030 路線圖是 2026-10-07 發表的官方願景。[Satoshi Upgrades](https://www.stacks.co/blog/what-are-the-satoshi-upgrades-muneeb-alis-three-frontier-plan-for-stacks-through-2030)
 - PoX-6 官方自稱為研究與開發、不是承諾；2027 為目標；還沒有 SIP。[PoX-6](https://www.stacks.co/blog/auction-based-self-custodial-bitcoin-staking-pox-6)
 - 聯合聲明：沒有立即而廣泛的威脅，同時要加快升級；兩份政府原文都沒有「六個月」。[聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) [NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
@@ -266,7 +266,7 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 - Muneeb 提到的「可貢獻給 Bitcoin Core 的私人小團隊」：未核實。
 - SIP-046「100% 贊成」：只有 Labs 的說法，沒有找到獨立公布的計票結果。
 - OpenAI／Anthropic 所說的數學弱點，是否適用於比特幣的 secp256k1 曲線、強度多大：演算法沒有公開，未確認。
-- 主網 4.1 的生效時刻：本文寫的「約 12/10 午後到晚上」是依出塊速度的推算，不是官方時間；以區塊高度 979,500 為準。
+- 主網 4.1 的生效區塊高度 979,500 與生效區塊時間 2026-12-10 11:34（台北時間）：已確認，來源是官方〈Stacks 4.1 is live〉與 Hiro 的 burn 區塊資料。
 
 ## 事實核對表
 
@@ -288,4 +288,4 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 | OpenAI／Anthropic 自家遷移提前到 2027 年上半年 | 確認 | [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) |
 | Stacks 後量子路線圖目標 2027 年 4 月；SIP 草稿在進行中；SIP 清單尚無後量子 SIP | 確認 | [Stacks 部落格](https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027) [SIP 清單](https://github.com/stacksgov/sips/blob/main/README.md) |
 | 測試網 4.1 已在 burn 區塊 45,300 生效；該區塊時間 2026-12-04 01:07 台北時間（UTC 12/3 17:07）。官方時間軸的 2026-11-25 是測試網完成升級的日期 | 確認 | [stacks-core](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [Hiro 測試網區塊](https://api.testnet.hiro.so/extended/v2/burn-blocks/45300) [Stacks 部落格](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) |
-| 主網 4.1 預計在區塊 979,500 生效，推算約 12/10 午後到晚上（台北時間） | 生效高度確認；時刻為整理者推算 | [stacks-core](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [Hiro API](https://api.hiro.so/v2/info) |
+| 主網 4.1 已生效；生效區塊高度 979,500；生效區塊時間 2026-12-10 11:34（台北時間） | 確認 | [stacks-core](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [Hiro 主網 burn 區塊 979,500](https://api.hiro.so/extended/v2/burn-blocks/979500) [Stacks 4.1 is live](https://www.stacks.co/blog/stacks-4-1-is-live) |
