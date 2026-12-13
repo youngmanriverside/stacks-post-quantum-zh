@@ -1,25 +1,25 @@
-# 還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）
+# 還沒有抗量子，但也沒有被攻破（截至 2026-12-13 沒有公開被證實的實際攻擊）
 
 - 頁面：https://youngmanriverside.github.io/stacks-post-quantum-zh/docs/stacks-4.1-post-quantum-2026-12-03/
 - 原始 Markdown：https://github.com/youngmanriverside/stacks-post-quantum-zh/blob/main/docs/stacks-4.1-post-quantum-2026-12-03.md
 - 語言：zh-Hant
-- 整理日期：2026-12-11，台北時間（Asia/Taipei, UTC+8）
+- 整理日期：2026-12-13，台北時間（Asia/Taipei, UTC+8）
 - 性質：個人事實整理，不是官方文件，也不是投資建議。
-- 說明：下面是與網站正文相同的全文（12/11 更新版），方便 AI 代理一次讀完。若倉庫改名，請同步改上面的網址（把 stacks-post-quantum-zh 換成新倉庫名）。
+- 說明：下面是與網站正文相同的全文（12/13 更新版），方便 AI 代理一次讀完。若倉庫改名，請同步改上面的網址（把 stacks-post-quantum-zh 換成新倉庫名）。
 
 ---
 
-# 還沒有抗量子，但也沒有被攻破（截至 12/9 沒有公開的實際攻擊）
+# 還沒有抗量子，但也沒有被攻破（截至 2026-12-13 沒有公開被證實的實際攻擊）
 
-- 整理日期：2026-12-11，台北時間（Asia/Taipei, UTC+8）
-- 事實截止：技術與政府文件以 2026-12-09 13:05 台北時間查核為準；鏈上高度同此時刻（主網 burn 979,366；測試網 burn 47,266）。
-- 標題／封面：「還沒有抗量子，但也沒有被攻破」（截至 12/9 沒有公開的實際攻擊）
+- 整理日期：2026-12-13，台北時間（Asia/Taipei, UTC+8）
+- 事實截止：技術與政府文件以 2026-12-09 13:05 台北時間查核為準；三層安全模型相關的開發者發言更新至 2026-12-13；鏈上高度同此時刻（主網 burn 979,366；測試網 burn 47,266）。
+- 標題／封面：「還沒有抗量子，但也沒有被攻破」（截至 2026-12-13 沒有公開被證實的實際攻擊）
 - 性質：個人事實整理，對應一支約 90 秒的說明短影音。不是官方文件，也不是投資建議。
 - 怎麼讀：先看結論，再看問與答。每句事實後面都有來源連結。文末把「已確認」和「未確認」分開列出，並附事實核對表。
 
-## 先看結論（截至 2026-12-09）
+## 先看結論（截至 2026-12-13）
 
-**還沒有抗量子，但也沒有被攻破。** 截至 12/9 沒有公開的實際攻擊。這是比較準確的一句話。
+**還沒有抗量子，但也沒有被攻破。** 截至 2026-12-13 沒有公開被證實的實際攻擊。這是比較準確的一句話。
 
 2026-12-02 美國政府的兩份公告，講的不是比特幣獨有的危機，而是所有還在用現行密碼學的系統。NSA 寫：國家安全系統、關鍵基礎設施，「以及現代科技幾乎每個面向」都依賴密碼學來保護通訊與可信系統。[來源：NSA 新聞稿，2026-12-02](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) ONCD、NSA、CISA 的聯合聲明則寫，這些能力關係到「保護我們通訊系統與其他數位基礎設施」的密碼系統，並點名科技、通訊、金融服務、能源、醫療等關鍵產業。[來源：聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) 兩份原文都沒有提到比特幣。
 
@@ -39,13 +39,15 @@
 
 截至 2026-12-09 能核對的事實：比特幣最受討論的方案 BIP-360（現名 P2MR）仍是草案，沒有啟用日期，本身也不含抗量子簽章。[來源：BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) Stacks 4.1 不是後量子升級。[來源：Stacks Labs，2026-12-03](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) 聯合聲明說，近期進展「沒有立即而廣泛的威脅」，同時呼籲加快升級。[來源：聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 
-一句話：**還沒有抗量子，也沒有被攻破。截至 12/9 沒有公開的實際攻擊。這是一起升級的機會，不必恐慌。**
+比特幣的安全也不是押在單一演算法上，而是密碼學、經濟激勵、分散驗證三層互相補位，並且可以靠社群共識升級密碼學；細節見問與答「比特幣的安全，是只靠單一演算法嗎？」。
+
+一句話：**還沒有抗量子，也沒有被攻破。截至 2026-12-13 沒有公開被證實的實際攻擊。這是一起升級的機會，不必恐慌。**
 
 ## 問與答
 
 ### 為什麼現在就該討論、提早準備？
 
-因為升級不是幾天就能做完的事，而且有些風險會在今天就開始累積（截至 12/9 沒有公開的實際攻擊）。
+因為升級不是幾天就能做完的事，而且有些風險會在今天就開始累積（截至 2026-12-13 沒有公開被證實的實際攻擊）。
 
 第一，升級往往要花好幾年。BIP-361 寫得直接：協調錢包、交易所、礦工和保管方，歷史上往往要花好幾年；分散的群體比較容易拖延；比特幣通過程式變更，歷史上常常要多年才被批准。[來源：BIP-361 Motivation](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0361.mediawiki) 即使是政府與企業的時程，BIP-360 引用的 CNSA 2.0 也把軟體與網路設備寫在 2030 年、瀏覽器與作業系統寫在 2033 年，NIST 則規劃 2035 年後不再允許單純使用橢圓曲線。[來源：BIP-360 Motivation](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) 這不是叫人恐慌，而是說明：要準備，就得留出以年為單位的時間。
 
@@ -53,7 +55,7 @@
 
 第三，比特幣改規則要靠全網共識，不能由單一總部發佈新版本就結束。BIP-360、BIP-361 的層級都是共識層軟分叉。[來源：BIP-360 標頭](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) [來源：BIP-361 標頭](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0361.mediawiki) 規則若要改變，還需要錢包、交易所、礦工和使用者一起跟上。這也是為什麼「現在討論」比「臨時趕工」合理。
 
-這三點加起來，只支持「提早把事實講清楚、開始準備」，不支持「現在已經被攻破」或「必須立刻買賣」；截至 12/9 沒有公開的實際攻擊。
+這三點加起來，只支持「提早把事實講清楚、開始準備」，不支持「現在已經被攻破」或「必須立刻買賣」；截至 2026-12-13 沒有公開被證實的實際攻擊。
 
 ### 12 月 2 日的政府公告，是只針對比特幣嗎？
 
@@ -87,9 +89,9 @@ BIP-361 還寫：截至 2026-03-01，超過 34% 的比特幣已在鏈上露出�
 
 ### 銀行和比特幣誰比較危險？
 
-兩邊目前都沒有被攻破的公開證據；截至 12/9 沒有公開的實際攻擊。比較有根據的差別，不是「誰比較難被破」，而是**誰比較慢完成升級、以及風險長在哪裡**。
+兩邊目前都沒有被攻破的公開證據；截至 2026-12-13 沒有公開被證實的實際攻擊。比較有根據的差別，不是「誰比較難被破」，而是**誰比較慢完成升級、以及風險長在哪裡**。
 
-先說「沒有被攻破」這一面（截至 12/9 沒有公開的實際攻擊）。聯合聲明的評估是：近期進展對那些密碼學「不構成立即而廣泛的威脅」。[來源：聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) 這份聲明涵蓋的是通訊與數位基礎設施，不是單指某一條鏈。NSA 同一天要國家安全系統立刻加速轉換，也沒有宣布哪一種現行算法已經被現場破解。[來源：NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+先說「沒有被攻破」這一面（截至 2026-12-13 沒有公開被證實的實際攻擊）。聯合聲明的評估是：近期進展對那些密碼學「不構成立即而廣泛的威脅」。[來源：聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) 這份聲明涵蓋的是通訊與數位基礎設施，不是單指某一條鏈。NSA 同一天要國家安全系統立刻加速轉換，也沒有宣布哪一種現行算法已經被現場破解。[來源：NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
 再說升級怎麼做。銀行、政府這類由機構營運的系統，升級是系統擁有者與營運者的內部工作。NSA 的對象就是「擁有者、營運者和供應商」，要他們盤點密碼依賴、排出轉換計畫並開始執行。[來源：NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) 口語上有人會說「總部可以統一換金鑰」：這是為了好懂的比喻，**不是政府公告的原句**。各家銀行實際上如何輪換金鑰，本文沒有逐一查它們的技術文件。
 
@@ -99,7 +101,7 @@ BIP-361 還寫：截至 2026-03-01，超過 34% 的比特幣已在鏈上露出�
 
 所以，持平的說法是：
 
-- 截至 12/9，兩邊都沒有公開的實際攻擊。
+- 截至 2026-12-13，兩邊都沒有公開被證實的實際攻擊。
 - 銀行等機構可以由營運單位在內部推動轉換，速度相對可以集中決策。
 - 比特幣要先有全網共識，再由使用者把幣遷到新地址，所以升級較慢、協調成本較高。
 - 這不是在比較「誰的密碼比較硬」，更不是投資建議。BIP-360 與 BIP-361 目前都還是草案，上面關於「搬到新地址」的句子，是在說明未來規則若通過會怎麼走，**不是叫讀者現在就操作**。
@@ -168,7 +170,7 @@ PoX-6 是比特幣質押的下一個版本構想。官方在 2026-11-04 寫：�
 
 ### 比特幣已經被攻破了嗎？AI 是不是破解了密碼學？
 
-截至 12/9 沒有公開的實際攻擊，也不要把「政府要加速升級」說成「現在已經被破解」。
+截至 2026-12-13 沒有公開被證實的實際攻擊，也不要把「政府要加速升級」說成「現在已經被破解」。
 
 2026-12-02 聯合聲明寫：美國的前沿 SI 公司已揭露「影響部分現用密碼學安全」的發現；「我們目前的評估，在與這些科技公司諮商後，是近期 SI 進展對那些密碼學不構成立即而廣泛的威脅。」[來源：聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 
@@ -180,7 +182,7 @@ PoX-6 是比特幣質押的下一個版本構想。官方在 2026-11-04 寫：�
 
 OpenAI 與 Anthropic 在 2026-12-05 發表的聯合聲明說，他們各自發現的弱點「與 Anthropic 近期的格密碼論文無關」，並說政府 12 月 2 日的公告指的就是這些發現。具體是哪一種密碼學、哪一個演算法，沒有公開。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) [來源：OpenAI 刊登的同一份聲明](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 
-另外，也有人把討論收成「AI 會猜出比特幣的密碼」。截至 12/9 沒有公開的實際攻擊顯示比特幣簽章已被偽造或破解。OpenAI 與 Anthropic 12/5 說，他們在測試未發布的模型時，各自發現某些保護網際網路的密碼學有數學上的弱點，這些弱點一直存在；他們說不影響 NIST 的後量子標準，也不是對大眾的立即威脅，但沒有點名是哪一種演算法。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) 比特幣開發者在 12/8 06:53 台北時間的設計提案裡寫到，他們對 secp256k1（比特幣使用的橢圓曲線）的離散對數問題「信心似乎在下降」。這是他們的原話，不代表已有攻擊被證實；這個弱點是否適用於比特幣、強度多大，目前沒有公開資料，屬於未確認。[來源：Delving Bitcoin 設計提案，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+另外，也有人把討論收成「AI 會猜出比特幣的密碼」。截至 2026-12-13 沒有公開被證實的實際攻擊顯示比特幣簽章已被偽造或破解。OpenAI 與 Anthropic 12/5 說，他們在測試未發布的模型時，各自發現某些保護網際網路的密碼學有數學上的弱點，這些弱點一直存在；他們說不影響 NIST 的後量子標準，也不是對大眾的立即威脅，但沒有點名是哪一種演算法。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) 比特幣開發者在 12/8 06:53 台北時間的設計提案裡寫到，他們對 secp256k1（比特幣使用的橢圓曲線）的離散對數問題「信心似乎在下降」。這是他們的原話，不代表已有攻擊被證實；這個弱點是否適用於比特幣、強度多大，目前沒有公開資料，屬於未確認。[來源：Delving Bitcoin 設計提案，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
 
 要準備的風險有兩種：一是將來若出現足夠強的量子電腦，可能從鏈上已公開的公鑰推出私鑰；二是這次被提到的數學弱點，如果適用於比特幣的曲線，也可能被傳統電腦利用，但後者的細節還沒公開。[來源：BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) [來源：ONCD／NSA／CISA 聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 
@@ -211,7 +213,7 @@ Stacks 創辦人 Muneeb 在 2026-12-03 03:47 UTC（11:47 台北時間）發了�
 Glassnode 的研究寫：「Under current cryptographic assumptions, a public key can be safely known because deriving the private key from it is computationally infeasible.」（依現行密碼學假設，公鑰可以被知道，因為從它推出私鑰在計算上不可行。）同一段接著寫，量子方面的疑慮是：足夠強的「密碼學相關量子電腦」，使用 Shor 演算法，原則上可以從已知的公鑰還原私鑰。[來源：Glassnode 研究，2026-05-20](https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/) BIP-360 也把密碼學相關量子電腦的主要威脅，寫成可能打破保護比特幣簽章的關鍵密碼學假設，並說明 Shor 演算法能讓量子電腦比傳統方法快指數級地解離散對數問題。[來源：BIP-360 Motivation](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki)
 
 **2. 這個「安全」有前提：沒有出現新的數學弱點。**
-OpenAI 與 Anthropic 在 2026-12-05 的聯合聲明說，他們在測試未發布的模型時，各自發現「某些保護網際網路的密碼學」有弱點，這些弱點「在底層數學裡，而且一直存在」；他們說不影響 NIST 的後量子標準，也不是對大眾的立即威脅，但沒有點名是哪一種演算法。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) 比特幣開發者 12/8 的設計提案也寫到，對 secp256k1 的離散對數問題「信心似乎在下降」。[來源：Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) 這個弱點是否適用於比特幣的曲線，目前沒有公開資料（未確認）。所以本文只說「截至 12/9 沒有公開的實際攻擊」，不說「絕對安全」。九位比特幣開發者 12/4 的聯合聲明也寫：「We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now.」（我們不知道有任何具體的攻擊，也沒有非公開的資訊，但認為現在就是行動的時候。）[來源：Delving Bitcoin 聯合聲明，2026-12-04](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
+OpenAI 與 Anthropic 在 2026-12-05 的聯合聲明說，他們在測試未發布的模型時，各自發現「某些保護網際網路的密碼學」有弱點，這些弱點「在底層數學裡，而且一直存在」；他們說不影響 NIST 的後量子標準，也不是對大眾的立即威脅，但沒有點名是哪一種演算法。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) 比特幣開發者 12/8 的設計提案也寫到，對 secp256k1 的離散對數問題「信心似乎在下降」。[來源：Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) 這個弱點是否適用於比特幣的曲線，目前沒有公開資料（未確認）。所以本文只說「截至 2026-12-13 沒有公開被證實的實際攻擊」，不說「絕對安全」。九位比特幣開發者 12/4 的聯合聲明也寫：「We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now.」（我們不知道有任何具體的攻擊，也沒有非公開的資訊，但認為現在就是行動的時候。）[來源：Delving Bitcoin 聯合聲明，2026-12-04](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
 
 **3. 升級要花好幾年，所以不能等量子電腦出現才開始。**
 BIP-361 寫：「Coordinating wallets, exchanges, miners and custodians historically takes years.」（協調錢包、交易所、礦工和保管方，歷史上往往要花好幾年。）[來源：BIP-361](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0361.mediawiki) 12/4 的開發者聯合聲明說，他們打算在 2027 年 1 月底前擬出一組提案，而且「這些提案會公開審查，是否採用取決於比特幣使用者」；聲明沒有設定啟用日期。[來源：Delving Bitcoin 聯合聲明，2026-12-04](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
@@ -219,6 +221,30 @@ BIP-361 寫：「Coordinating wallets, exchanges, miners and custodians historic
 **4. 公鑰已經公開在鏈上的幣，是將來最早可能被鎖定的部分，因此更需要提早準備。**
 BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例如已暴露的公鑰）的攻擊，攻擊者有很長的時間可以計算，這很可能是最早出現的量子攻擊。[來源：BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) Glassnode 在 2026-11-10 的官方貼文寫：全部比特幣的 35.4%（712 萬枚）有可見的公鑰，是將來量子電腦可能鎖定的部分；其中 25.8% 的供應量因地址重複使用而暴露；「Moving those coins to a fresh address ends this exposure.」（把這些幣移到新地址，就能結束這種暴露。）[來源：Glassnode 官方 X 貼文，2026-11-10](https://x.com/glassnode/status/2120148394287280471) Glassnode 較早的研究（2026-05-20）寫的是 604 萬枚（30.2%）。[來源：Glassnode 研究，2026-05-20](https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/)
 請注意：這是在說明「將來若出現足夠強的量子電腦」時，哪些幣比較早暴露，**不是叫讀者現在就搬幣**。要轉到哪一種新的地址類型，取決於將來通過的規則；BIP-360、BIP-361 目前都還是草案。
+
+### 比特幣的安全，是只靠單一演算法嗎？
+
+不是。比特幣的安全不是押在單一演算法上，而是密碼學、經濟激勵、分散驗證三層互相補位，並且可以靠社群共識以軟分叉升級密碼學。截至 2026-12-13 沒有公開被證實的實際攻擊；但多位 Bitcoin Core 開發者已把更換簽章列為最高優先。比特幣的韌性來自「可以被檢驗、可以被升級」，不是「保證不會被破」。以下整理 Bitcoin Core 開發者、密碼學家與產業先進的第一手發言，是個人整理，不是他們的共同聲明。
+
+**第一層：密碼學。** 簽章證明「這筆錢是持有人授權花出的」，雜湊把區塊與腳本串起來。Bitcoin Core 開發者 Pieter Wuille 解釋，如果地址放的是公鑰的雜湊，公鑰要到花錢的那一刻才會公開；但他也直說，這個常被提到的優點「最多只是邊際效果，最差還會給人錯誤的安全感」，因為地址常被重複使用、公鑰也常被分享，花錢時還是會露出來。[來源：Pieter Wuille，2020](https://bitcoin.stackexchange.com/revisions/95133/3) 所以重點是：密碼學能不能換。Adam Back 提醒，比特幣以前就換過雜湊（從 P2SH 的 RIPEMD-160 到 P2WSH 的 SHA-256），也加過新的簽章（Schnorr）。[來源：Adam Back，2026-12-09](https://x.com/adam3us/status/2130371207677546855) Satoshi 在 2010 年也寫過，如果 SHA-256 完全被破，大家可以約定出事前的誠實鏈，鎖定它，再換新的雜湊函數繼續走。[來源：Satoshi Nakamoto，Bitcointalk，2010](https://bitcointalk.org/index.php?topic=191.msg1585#msg1585)
+
+**第二層：經濟激勵。** 白皮書寫道，只要誠實節點合計掌握的算力多過任何合謀的攻擊者節點，系統就是安全的；手上有大量算力的人，照規則挖礦拿到新幣，通常比破壞系統和自己財富的有效性更划算。[來源：比特幣白皮書第 6 節](https://bitcoin.org/bitcoin.pdf) Adam Back 的說法是「比特幣靠的是經濟博弈，不是一廂情願」。[來源：Adam Back，2025-09-19](https://x.com/adam3us/status/1968995718267376085) 不過 Jameson Lopp 的博弈分析也補上誠實的一面：這個激勵不是無條件的，在手續費低或礦工算力低時，礦工有誘因繼續誠實延伸區塊鏈；但掌握超過一半網路算力的礦工，不需要多少誘因就可能重組區塊鏈。[來源：Jameson Lopp，2026-05-21](https://blog.lopp.net/quantum-attack-game-theory/)
+
+**第三層：分散驗證。** Pieter Wuille 寫道，網路上「經濟上有分量的全節點」決定了網路的規則；礦工的工作是做出符合這些規則的區塊，違規的區塊會被網路拒絕，礦工也就失去那些區塊的收入。[來源：Pieter Wuille，2017](https://bitcoin.stackexchange.com/posts/51403/revisions) Andreas Antonopoulos 也說，權威且獨立地驗證交易，就是自己跑節點的原因。[來源：Andreas Antonopoulos，2018](https://www.youtube.com/watch?v=KAhY2ymI-tg) Jameson Lopp 則提醒，決定比特幣未來的不是節點數量，而是經濟多數的節點；如果經濟上有分量的節點因集中而變少，協定的治理會變得更集中、更脆弱。[來源：Jameson Lopp，2024-11-03](https://blog.lopp.net/on-ossification/)
+
+**三層合起來看。** 要偷錢，得先破簽章；要改寫歷史，得付出算力成本；要改規則，還得讓經濟上有分量的全節點接受。Wuille 也說明，軟分叉需要算力多數，加上經濟上有分量的節點採用執行新規則的程式；特定軟體的開發者並不能直接控制這兩邊。[來源：Pieter Wuille，2017](https://bitcoin.stackexchange.com/posts/51403/revisions) Matt Corallo 在 12/11 也重申，這類變更必須像其他提案一樣，是社群同意的軟分叉。[來源：Matt Corallo，2026-12-11](https://x.com/TheBlueMatt/status/2131358907545031038)
+
+**但「有韌性」不等於「不會被破」。** 三層不是三個彼此獨立的保險：如果簽章層真的被破，全節點只能檢查簽章是否有效，經濟激勵也擋不住公鑰已經暴露的幣被盜。十位開發者 12/8 的密碼學升級設計提案也寫到，比特幣誕生時帶著一組密碼學假設，至今沒有任何一個被移除。[來源：Delving Bitcoin 設計提案，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+
+12/9 到 12/12，開發者之間的看法有明顯分歧：
+
+- **Tim Ruffing（Bitcoin 簽章函式庫維護者之一）12/12：** 寫道我們其實不知道情況有多糟，但很嚴重的攻擊「完全在可能範圍內」，主張盡快離開 secp256k1；如果等到有證明才行動，就會由對方決定比特幣何時遷移。他也寫，發現新攻擊本身，不代表今天就有人能破解金鑰。[來源：Tim Ruffing，Delving Bitcoin，2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
+- **Jonas Nick（Bitcoin 開發者）12/9：** 寫道他不再認為 AI 找到 secp256k1 實用攻擊是「非常不可能」，應該為那種情況做準備；同時說這不是呼籲倉促的軟分叉，但現在該在比特幣生態裡建立共識。[來源：Jonas Nick，2026-12-09](https://x.com/n1ckler/status/2130680475710550502)
+- **Jameson Lopp 12/7：** 在文章中認為，近期的橢圓曲線（ECC）疑慮看起來是被過度渲染的 FUD。這是他的判斷。[來源：Jameson Lopp，2026-12-07](https://blog.lopp.net/kill-the-curve-or-no-coin-left-behind/)
+- **Robin Linus 12/8：** 在設計提案的討論串裡寫，沒有附上可獨立驗證證據的「密碼學緊急狀況」說法，應被視為對比特幣社會層的潛在攻擊。[來源：Robin Linus，Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+- **Matt Corallo（Bitcoin Core 開發者）12/11：** 也寫到，讓所有人現在就改用真正的後量子密碼學，很可惜並不實際。[來源：Matt Corallo，2026-12-11](https://x.com/TheBlueMatt/status/2131358907545031038)
+
+這些看法對急迫程度不同，共同點是：如果簽章層真的出事，經濟激勵擋不住「公鑰已經暴露」的幣被盜，所以不重複使用地址，加上密碼學能夠升級，才是關鍵。比特幣的特點是升級比較慢，因為要協調錢包、礦工、交易所與使用者；換來的是規則不會被單方面改寫。這是在說升級方式，不是說比特幣比較難被破。
 
 ### 一般人最容易講錯的句子
 
@@ -230,9 +256,10 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 6. 「BIP-360 已經通過或已啟用。」——錯。截至 2026-12-09 仍是 Draft。[來源：BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki)
 7. 「PoX-6 明年一定上線。」——錯。2027 是官方目標，不是已確認的啟用日。
 8. 「所以現在應該立刻搬幣／買賣。」——本文沒有這樣的建議；相關提案仍是草案。
-9. 「AI 會猜出比特幣的密碼／AI 快要破解簽章。」——截至 12/9 沒有公開的實際攻擊。OpenAI 與 Anthropic 12/5 說他們發現某些現用密碼學的數學弱點，但沒有點名演算法；這個弱點是否適用於比特幣，目前沒有公開資料。要準備的風險有兩種：將來量子電腦可能從已公開的公鑰推出私鑰，以及這次被提到的數學弱點若適用於比特幣曲線、也可能被傳統電腦利用。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) [來源：BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) [來源：Delving Bitcoin 設計提案，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+9. 「AI 會猜出比特幣的密碼／AI 快要破解簽章。」——截至 2026-12-13 沒有公開被證實的實際攻擊。OpenAI 與 Anthropic 12/5 說他們發現某些現用密碼學的數學弱點，但沒有點名演算法；這個弱點是否適用於比特幣，目前沒有公開資料。要準備的風險有兩種：將來量子電腦可能從已公開的公鑰推出私鑰，以及這次被提到的數學弱點若適用於比特幣曲線、也可能被傳統電腦利用。[來源：OpenAI／Anthropic 聯合聲明，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) [來源：BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) [來源：Delving Bitcoin 設計提案，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+10. 「比特幣的安全靠三層防護，所以不會被破。」——前半句可以成立：安全是密碼學、經濟激勵、分散驗證三層互相補位。後半句不成立：如果簽章層真的被破，另外兩層擋不住公鑰已暴露的幣被盜；開發者之間對急迫程度也有分歧。比較準確的是：韌性來自「可以被檢驗、可以被升級」，不是「保證不會被破」。
 
-## 已確認（截至 2026-12-09）
+## 已確認（截至 2026-12-13）
 
 - 12/2 兩份政府公告的適用範圍是通訊、數位基礎設施、國家安全系統、關鍵基礎設施，以及科技、金融服務等產業；原文沒有提到比特幣。[NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) [聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 - NSA 寫對手已在收集加密資訊、等能力出現後再解密；這是針對加密資料。[NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
@@ -250,7 +277,7 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 - PoX-6 官方自稱為研究與開發、不是承諾；2027 為目標；還沒有 SIP。[PoX-6](https://www.stacks.co/blog/auction-based-self-custodial-bitcoin-staking-pox-6)
 - 聯合聲明：沒有立即而廣泛的威脅，同時要加快升級；兩份政府原文都沒有「六個月」。[聯合聲明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) [NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - 2026-12-02，亞馬遜、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI 與 Oracle 發表聯合聲明，支持盡快遷移到 NIST 後量子密碼標準，並寫正在協助把改變實作到網際網路上；原文沒有提到比特幣，也不是在替比特幣背書已經抗量子。[OpenAI 刊登](https://openai.com/index/joint-statement-post-quantum-cryptography/) [Anthropic 刊登](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography/)
-- 截至 12/9 沒有公開的實際攻擊。OpenAI 與 Anthropic 12/5 說各自發現某些現用密碼學的數學弱點，演算法沒有公開；要準備的風險有兩種：將來量子電腦可能從已暴露公鑰推出私鑰，以及這次的數學弱點若適用於比特幣曲線、也可能被傳統電腦利用。[OpenAI／Anthropic，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) [比特幣開發者聯合聲明，2026-12-04](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166) [BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki)
+- 截至 2026-12-13 沒有公開被證實的實際攻擊。OpenAI 與 Anthropic 12/5 說各自發現某些現用密碼學的數學弱點，演算法沒有公開；要準備的風險有兩種：將來量子電腦可能從已暴露公鑰推出私鑰，以及這次的數學弱點若適用於比特幣曲線、也可能被傳統電腦利用。[OpenAI／Anthropic，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography) [比特幣開發者聯合聲明，2026-12-04](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166) [BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki)
 - OpenAI 與 Anthropic 12/5 聯合聲明：他們發現的弱點與 Anthropic 近期的格密碼論文無關；政府 12/2 公告指的是這些發現；演算法沒有公開。[OpenAI／Anthropic，2026-12-05](https://www.anthropic.com/news/joint-statement-cryptography)
 - 九位比特幣開發者 12/4 聯合聲明：後量子簽章是最高優先；目標 2027 年 1 月底前擬出一組提案；他們說目前不知道有任何具體攻擊。[Delving Bitcoin](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
 - Chrome 自 2027-03-15 起，打算不再信任使用 ECDSA P-256 的憑證機構金鑰。[Google 安全部落格](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
@@ -258,6 +285,21 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 - sBTC v1 存款「最早」2026-12-19 才停止，不是已確定的停用日。[Builders note，2026-11-11](https://forum.stacks.org/t/builders-note-these-sbtc-security-enhancements-ahead)
 - Glassnode 官方：2026-05-20 研究寫 604 萬枚 BTC（30.2%）的公鑰已可見；2026-11-10 官方 X 貼文寫 712 萬枚（35.4%）。兩者都是 Glassnode 自己發布的數字，日期不同。[Glassnode 研究](https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/) [Glassnode X，2026-11-10](https://x.com/glassnode/status/2120148394287280471)
 - 12/4 聯合聲明由九位開發者以個人身分署名，包括 Pieter Wuille（@sipa）與 Matt Corallo（@MattCorallo）；他們打算在 2027 年 1 月底前擬出一組提案。[Delving Bitcoin](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
+- 比特幣的安全不是押在單一演算法上：白皮書以誠實算力多數與經濟誘因說明安全性，節點只接受有效區塊。[比特幣白皮書](https://bitcoin.org/bitcoin.pdf)
+- Pieter Wuille 2020：地址放公鑰的雜湊，公鑰在花錢前不會公開；但他認為這個優點「最多只是邊際效果，最差還會給人錯誤的安全感」。[Pieter Wuille，2020](https://bitcoin.stackexchange.com/revisions/95133/3)
+- Pieter Wuille 2017：網路規則由「經濟上有分量的全節點」決定；違規區塊會被拒絕，礦工失去收入；軟分叉需要算力多數加上經濟上有分量的節點採用。[Pieter Wuille，2017](https://bitcoin.stackexchange.com/posts/51403/revisions)
+- Satoshi 2010：若 SHA-256 完全被破，大家可以約定出事前的誠實鏈，再換新雜湊繼續。[Bitcointalk，2010](https://bitcointalk.org/index.php?topic=191.msg1585#msg1585)
+- Adam Back 12/9：比特幣以前換過雜湊（P2SH 的 RIPEMD-160 到 P2WSH 的 SHA-256），也加過 Schnorr 簽章。[Adam Back，2026-12-09](https://x.com/adam3us/status/2130371207677546855)
+- Adam Back 2025：比特幣靠經濟博弈，不是一廂情願。[Adam Back，2025-09-19](https://x.com/adam3us/status/1968995718267376085)
+- Jameson Lopp 2026-05-21：經濟激勵有邊界，超過一半算力的礦工不需要多少誘因就可能重組區塊鏈。[Jameson Lopp，2026-05-21](https://blog.lopp.net/quantum-attack-game-theory/)
+- Andreas Antonopoulos 2018：權威且獨立地驗證交易，是自己跑節點的原因。[Andreas Antonopoulos，2018](https://www.youtube.com/watch?v=KAhY2ymI-tg)
+- Jameson Lopp 2024：決定未來的是經濟多數的節點；有分量的節點變少，治理會更集中、更脆弱。[Jameson Lopp，2024-11-03](https://blog.lopp.net/on-ossification/)
+- 十位開發者 12/8 設計提案：比特幣的密碼學假設至今沒有任何一個被移除。[Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+- Robin Linus 12/8：沒有可獨立驗證證據的「密碼學緊急狀況」說法，應被視為對比特幣社會層的潛在攻擊。[Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+- Jonas Nick 12/9：不再認為 AI 找到 secp256k1 實用攻擊是「非常不可能」，應為那種情況做準備；但不是呼籲倉促軟分叉。[Jonas Nick，2026-12-09](https://x.com/n1ckler/status/2130680475710550502)
+- Matt Corallo 12/11：這類變更必須像其他提案一樣，是社群同意的軟分叉；讓所有人現在就改用真正的後量子密碼學並不實際。[Matt Corallo，2026-12-11](https://x.com/TheBlueMatt/status/2131358907545031038)
+- Tim Ruffing 12/12：很嚴重的攻擊「完全在可能範圍內」，主張盡快離開 secp256k1；同時寫發現新攻擊本身不代表今天就有人能破解金鑰。[Delving Bitcoin，2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
+- Jameson Lopp 12/7：認為近期的 ECC 疑慮看起來是被過度渲染的 FUD（他的判斷）。[Jameson Lopp，2026-12-07](https://blog.lopp.net/kill-the-curve-or-no-coin-left-behind/)
 
 ## 未確認
 
@@ -269,6 +311,8 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 - SIP-046「100% 贊成」：只有 Labs 的說法，沒有找到獨立公布的計票結果。
 - OpenAI／Anthropic 所說的數學弱點，是否適用於比特幣的 secp256k1 曲線、強度多大：演算法沒有公開，未確認。
 - 主網 4.1 的生效區塊高度 979,500 與生效區塊時間 2026-12-10 11:34（台北時間）：已確認，來源是官方〈Stacks 4.1 is live〉與 Hiro 的 burn 區塊資料。
+- 12/9 到 12/12 開發者對 secp256k1 風險急迫程度的分歧：各自的發言已核對原文，但哪一方判斷正確，目前沒有公開可驗證的證據，本文不下結論。
+- 「三層互相補位」是整理者綜合多份第一手來源的概括，不是某一位開發者的原句。
 
 ## 事實核對表
 
@@ -282,7 +326,7 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 | BIP-361 的 34% 已露公鑰 | 未獨立核實 | [BIP-361](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0361.mediawiki) |
 | 「銀行總部統一換金鑰」為原文 | 未確認（白話比喻） | 對照 [NSA 新聞稿](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
 | 八家公司 12/2 聯合聲明支持盡快遷移到 NIST 後量子標準；原文未提比特幣，不是替比特幣背書已抗量子 | 確認 | [OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/) [Anthropic](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography/) |
-| 截至 12/9 沒有公開的實際攻擊 | 確認（為開發者聯合聲明與兩家 AI 公司聲明的表述；「沒有公開」不等於「已證明沒有弱點」） | [Delving Bitcoin](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166) [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) |
+| 截至 2026-12-13 沒有公開被證實的實際攻擊 | 確認（為開發者聯合聲明與兩家 AI 公司聲明的表述；「沒有公開」不等於「已證明沒有弱點」） | [Delving Bitcoin](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166) [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) |
 | 要準備的風險有兩種：將來量子電腦可能從已暴露公鑰推出私鑰；這次的數學弱點若適用於比特幣曲線，也可能被傳統電腦利用 | 量子一項確認（BIP-360 的技術說明）；數學弱點是否適用於比特幣：未確認 | [BIP-360](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki) [Delving Bitcoin](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) |
 | OpenAI／Anthropic 12/5：弱點與 Anthropic 近期的格密碼論文無關；政府 12/2 公告指的是這些發現 | 確認 | [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) |
 | 比特幣開發者 12/4：後量子簽章最高優先；2027 年 1 月底前擬出提案 | 確認 | [Delving Bitcoin](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166) |
@@ -291,3 +335,15 @@ BIP-360 把「長期暴露」攻擊說明為：針對鏈上已暴露資料（例
 | Stacks 後量子路線圖目標 2027 年 4 月；SIP 草稿在進行中；SIP 清單尚無後量子 SIP | 確認 | [Stacks 部落格](https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027) [SIP 清單](https://github.com/stacksgov/sips/blob/main/README.md) |
 | 測試網 4.1 已在 burn 區塊 45,300 生效；該區塊時間 2026-12-04 01:07 台北時間（UTC 12/3 17:07）。官方時間軸的 2026-11-25 是測試網完成升級的日期 | 確認 | [stacks-core](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [Hiro 測試網區塊](https://api.testnet.hiro.so/extended/v2/burn-blocks/45300) [Stacks 部落格](https://www.stacks.co/blog/stacks-4-1-clarity-7-what-to-expect) |
 | 主網 4.1 已生效；生效區塊高度 979,500；生效區塊時間 2026-12-10 11:34（台北時間） | 確認 | [stacks-core](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0) [Hiro 主網 burn 區塊 979,500](https://api.hiro.so/extended/v2/burn-blocks/979500) [Stacks 4.1 is live](https://www.stacks.co/blog/stacks-4-1-is-live) |
+| 比特幣的安全不是押在單一演算法上，而是密碼學、經濟激勵、分散驗證三層互相補位 | 確認為對多份第一手來源的整理（整理者的概括） | [比特幣白皮書](https://bitcoin.org/bitcoin.pdf) [Pieter Wuille，2017](https://bitcoin.stackexchange.com/posts/51403/revisions) |
+| Wuille 2020：雜湊地址能延後公鑰曝光，但保護「最多只是邊際效果」 | 確認 | [Pieter Wuille，2020](https://bitcoin.stackexchange.com/revisions/95133/3) |
+| 比特幣以前換過雜湊、加過 Schnorr 簽章；Satoshi 2010 提過雜湊被破時換新雜湊 | 確認（為 Back 與 Satoshi 的原話） | [Adam Back，2026-12-09](https://x.com/adam3us/status/2130371207677546855) [Bitcointalk，2010](https://bitcointalk.org/index.php?topic=191.msg1585#msg1585) |
+| 白皮書：誠實算力多數則系統安全；照規則挖礦通常比破壞系統划算 | 確認 | [比特幣白皮書](https://bitcoin.org/bitcoin.pdf) |
+| 經濟激勵有邊界：高額誘因下重組可能划算 | 確認（為 Lopp 的分析） | [Jameson Lopp，2026-05-21](https://blog.lopp.net/quantum-attack-game-theory/) [Adam Back，2025-09-19](https://x.com/adam3us/status/1968995718267376085) |
+| 規則由經濟上有分量的全節點執行；軟分叉需要算力多數與節點採用 | 確認 | [Pieter Wuille，2017](https://bitcoin.stackexchange.com/posts/51403/revisions) [Andreas Antonopoulos，2018](https://www.youtube.com/watch?v=KAhY2ymI-tg) [Jameson Lopp，2024-11-03](https://blog.lopp.net/on-ossification/) |
+| Matt Corallo 12/11：變更要走社群同意的軟分叉；全員立刻改用後量子密碼學並不實際 | 確認 | [Matt Corallo，2026-12-11](https://x.com/TheBlueMatt/status/2131358907545031038) |
+| 12/8 設計提案：比特幣的密碼學假設至今沒有任何一個被移除 | 確認 | [Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) |
+| Tim Ruffing 12/12：嚴重攻擊完全在可能範圍內，主張盡快離開 secp256k1；發現新攻擊不代表今天就能破解金鑰 | 確認（為 Ruffing 的立場） | [Tim Ruffing，2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) |
+| Jonas Nick 12/9：不再認為 AI 找到實用攻擊「非常不可能」，但不是呼籲倉促軟分叉 | 確認（為 Nick 的立場） | [Jonas Nick，2026-12-09](https://x.com/n1ckler/status/2130680475710550502) |
+| Jameson Lopp 12/7：近期 ECC 疑慮看起來被過度渲染 | 確認（為 Lopp 的判斷，非定論） | [Jameson Lopp，2026-12-07](https://blog.lopp.net/kill-the-curve-or-no-coin-left-behind/) |
+| Robin Linus 12/8：沒有可獨立驗證證據的緊急說法，應視為對社會層的潛在攻擊 | 確認（為 Linus 的立場） | [Delving Bitcoin，2026-12-08](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) |
